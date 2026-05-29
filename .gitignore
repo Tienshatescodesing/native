@@ -1,0 +1,14 @@
+# Python / Backend
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+env/
+.env
+
+# React Native / Frontend / Expo
+frontend_moi/node_modules/
+frontend_moi/.expo/
+frontend_moi/dist/
+frontend_moi/npm-debug.*
+node_modules
